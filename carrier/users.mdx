@@ -1,0 +1,57 @@
+---
+title: "Users"
+description: "Invite drivers and admins, set roles, and manage who's assigned to which truck."
+---
+
+**Users** is the people side of your account. Anyone who logs into FR888T on your behalf — drivers running loads, admins managing dispatch — lives here. The page is a search-and-card layout: each user is one card with role, assigned truck, and contact details.
+
+Open it from **Menu → Users**.
+
+<Frame> <img src="/images/carrier/fleet-drivers.png" alt="Users list with driver and admin cards" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Each user card shows:
+
+- **Name + initials avatar** and the carrier reference (`FR888T-PR-...`).
+- **Role** — **Driver** or **Admin**. Drivers see loads and run trips; admins manage the account, fleet, and other users.
+- **Truck** — which truck this driver is assigned to. Empty for admins, or for drivers you haven't assigned yet.
+- **Email + phone** — what we use for offer notifications and password resets.
+
+The **⋯** menu on each card is where edit, role change, and removal live.
+
+## Add a new user
+
+<Frame> <img src="/images/carrier/add-new-user.png" alt="Add New User modal" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Tap **+ Add User** (top-right). The modal asks for:
+
+- **Name** — first and last.
+- **Email address** — where the invitation lands.
+- **Phone number** — where the temporary password is texted. The hint reads *"We'll send details for your driver to get access here."*
+- **Role** — **Admin** or **Driver**. You can change it later.
+
+Tap **Submit**. The new user receives an SMS + email with a temporary password and a link to download the app. Their first-time flow is documented in [Invited driver](/carrier/invited-driver) — it walks them through password reset, phone verification, and driver-specific document uploads (license, medical, background check). Until they finish, the user appears on the list but their compliance status sits **Under Review**.
+
+<Tip>
+Drivers must complete their personal verification before they can run loads — even if your company is already verified. If a driver is sitting on **Pending** for more than 48 hours, ping them to finish the [invited driver](/carrier/invited-driver) flow.
+</Tip>
+
+## Assign drivers to a truck
+
+<Frame> <img src="/images/carrier/assign-truck-drivers.png" alt="Assign Truck Drivers modal" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+A truck without a driver can't accept loads. To assign one, open the truck from [Fleet](/carrier/fleet), tap **⋯ → Assign driver**, pick the user from the dropdown, and tap **Confirm**. The modal previews the truck (name, equipment, payload) so you don't accidentally assign someone to the wrong rig.
+
+Multiple drivers can be assigned to the same truck — useful for team driving or when drivers swap rigs by shift.
+
+## Remove a driver from a truck
+
+<Frame> <img src="/images/carrier/remove-driver-from-truck.png" alt="Remove Driver from Truck modal" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+From the same truck's **⋯** menu, tap **Remove driver** to see everyone currently assigned. Hit **Remove** next to the driver(s) you want to unlink, then **Confirm**. This only severs the truck assignment — the user still exists on your account and can be assigned to a different truck.
+
+To remove a user from the account entirely, use the **⋯** menu on their user card and pick **Delete user**.
+
+## What's next
+
+- **[Invited driver](/carrier/invited-driver)** — what the new driver sees on their first login.
+- **[Fleet](/carrier/fleet)** — the truck side of the same assignment relationship.

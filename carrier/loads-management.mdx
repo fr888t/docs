@@ -1,0 +1,166 @@
+---
+title: "Loads management"
+description: "Find offers, accept loads, run the trip, and review history — the day-to-day of being on FR888T."
+---
+
+This is where the work happens. Once you're [verified](/carrier/pending-verification) and online, the **Loads** tab is your control panel — incoming offers, the load you're currently running, and the history of everything you've completed. The flow has three states: *waiting* (you're online, no match yet), *active* (you've accepted a load and are running it), and *complete* (paid and archived).
+
+Open the tab anytime by tapping the package icon in the bottom nav.
+
+## A new offer arrives
+
+<Frame> <img src="/images/carrier/6-driver-load-alert.png" alt="Incoming load offer with countdown" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+When the matcher finds a load for you, the offer pops up full-screen with the payout, the lane, and a **countdown timer** (typically a few minutes). The card shows everything you need to decide: payout (`$5,800`), offered RPM vs your truck's RPM, weight, distance, equipment, commodity, and pickup/dropoff with windows.
+
+Tap **Accept** to take it. If you let the timer run out, the offer goes to the next-best matched carrier — see [Load navigation](/carrier/load-navigation) for how matching works.
+
+<Frame><img src="/images/carrier/email-new-shipment-offer-email.png" alt="New shipment offer email" /></Frame>
+
+You also get an email mirror of the offer with the same details and a **Review & respond to offer** button — useful if you missed the in-app notification.
+
+## Matches and Active tabs
+
+<Frame>
+  <div style={{display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center"}}>
+    <img src="/images/carrier/4-driver-loads.png" alt="Matches tab with offers and active load" style={{maxWidth: "215px", height: "auto"}} />
+    <img src="/images/carrier/1-driver-loads.png" alt="Active load card" style={{maxWidth: "215px", height: "auto"}} />
+  </div>
+</Frame>
+
+The Loads screen has two tabs:
+
+- **Matches** — offers waiting on your decision. Each card shows the countdown and a one-tap accept.
+- **Active** — the load you've accepted and are running.
+
+Each card shows shipper, dispatcher, commodity + weight, payout (with $/mi), and the lane (origin → destination with pickup/dropoff windows). Tap a card for the full detail screen.
+
+## Load details
+
+<Frame> <img src="/images/carrier/2-driver-full-load-details.png" alt="Full load detail screen with shipper notes" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+The detail screen is the source of truth for the load. It includes:
+
+- **Shipper notes** — anything special the shipper flagged (handling instructions, livestock quirks, equipment specifics).
+- **Recommended Schedule** — suggested driving windows that meet the pickup/dropoff times.
+- **Rate Breakdown** — line items behind the payout.
+- **Upload Accessorials** — for any extra charges you need to claim (detention, lumper fees, etc.).
+- **Load Details** — weight, distance, and reference number.
+
+The orange button at the bottom advances the trip — it changes label as the load progresses (**Start heading to pickup** → **I'm at the pickup** → **Finish loading** → and so on).
+
+## The trip lifecycle
+
+Once you've accepted, the load runs through a fixed sequence. Each step has its own button; the app advances automatically when geofencing detects you've arrived.
+
+### 1. Heading to pickup
+
+<Frame> <img src="/images/carrier/4-start-pickup.png" alt="Start heading to pickup" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+A trip overview map appears with the route, the pickup callout, and an arrival estimate. Tap **Start heading to pickup**.
+
+### 2. En route — turn-by-turn
+
+<Frame> <img src="/images/carrier/5-to-pickup.png" alt="Turn-by-turn navigation to pickup" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Turn-by-turn directions take over: current maneuver up top, the next one underneath. The bottom card tracks miles remaining and ETA. Background nav keeps running if you switch apps.
+
+### 3. At pickup
+
+<Frame> <img src="/images/carrier/6-at-pickup.png" alt="Arrived at pickup — confirm" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+When you arrive in the pickup geofence, a banner shows **Arrived Pickup** with the facility name. Tap **I'm at the pickup** to confirm.
+
+### 4. Loading
+
+<Frame> <img src="/images/carrier/7-finish-loading.png" alt="Loading in progress with timer" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+A live **Loading In Progress** timer starts so the shipper has a record of dwell time. Tap **Finish loading** when the trailer is sealed and ready to roll.
+
+### 5. Pickup documents
+
+<Frame> <img src="/images/carrier/8-pickup-upload-documents-modal.png" alt="Upload pickup documents" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Upload your **Bill of Lading** as a photo or file. You can add **Other** documents (seal manifest, weight ticket, anything the shipper handed you) under the same modal — tap **+ Add another document** for more slots. Tap **Upload Pickup Documents** to submit.
+
+<Tip>
+Snap photos in even light against a flat surface. Unreadable BOLs are the most common reason a settlement gets held up.
+</Tip>
+
+### 6. Heading to dropoff
+
+<Frame> <img src="/images/carrier/10-start-dropoff.png" alt="Start heading to dropoff" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Same trip overview pattern, now pointing at the dropoff. Tap **Start heading to dropoff**.
+
+### 7. En route — turn-by-turn
+
+<Frame> <img src="/images/carrier/11-to-dropoff.png" alt="Turn-by-turn navigation to dropoff" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Turn-by-turn directions to the consignee. The bottom card tracks miles and ETA the same way it did on the pickup leg.
+
+### 8. At dropoff
+
+<Frame> <img src="/images/carrier/12-at-dropoff.png" alt="Arrived at dropoff — confirm" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+The geofence trips again on arrival; banner reads **Arrived**. Tap **I'm at the dropoff**.
+
+### 9. Unloading and finish
+
+<Frame> <img src="/images/carrier/13-finish-trip.png" alt="Unloading in progress" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+An **Unloading In Progress** timer runs while the consignee unloads. Tap **Finish trip** once it's done.
+
+### 10. Drop-off documents
+
+<Frame> <img src="/images/carrier/14-dropoff-upload-documents-modal.png" alt="Upload drop-off documents" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Upload **Proof of Delivery** — typically the signed BOL — plus any extras under **Other**. Tap **Upload Drop-off Documents**. The trip is now complete.
+
+### Trip complete email
+
+<Frame><img src="/images/carrier/email-after-finishing-a-load.png" alt="Payable issued email after finishing a load" /></Frame>
+
+A **Payable** email confirms the load is closed and your payable is issued. FR888T settles carrier payables after the shipper's payment clears, and the dashboard shows the live status. See [Earnings](/carrier/earnings) for payout tracking.
+
+## Cancelling a load
+
+<Frame>
+  <div style={{display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center"}}>
+    <img src="/images/carrier/3-driver-cancel-load.png" alt="Cancel load — preset reasons" style={{maxWidth: "215px", height: "auto"}} />
+    <img src="/images/carrier/4-driver-cancel-load.png" alt="Cancel load — Other reason details" style={{maxWidth: "215px", height: "auto"}} />
+  </div>
+</Frame>
+
+Tap **Cancel Load** at the top of the load detail screen. Pick a reason — **Equipment issue**, **Driver schedule conflict**, **Weather conditions**, or **Other** (free text). A **$75 cancellation fee** applies to the load and will be deducted from your next settlement. Tap **Cancel pickup** to confirm.
+
+<Tip>
+Cancelling is sometimes the right call (truck breakdown, weather closure), but it costs you and dings the shipper. If you can avoid accepting in the first place, do that — the offer just rolls to the next matched carrier with no penalty.
+</Tip>
+
+## History
+
+<Frame> <img src="/images/carrier/history-jpg.png" alt="Loads history list" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+The **History** tab archives every completed load with the shipper, commodity, lane, and payout. Tap **View Details** on any row to pull up the full record — useful for accounting, disputes, or just remembering where you ran last month.
+
+## Empty states
+
+<Frame>
+  <div style={{display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center"}}>
+    <img src="/images/carrier/1-driver-loads-1.png" alt="Loads tab — offline empty state" style={{maxWidth: "215px", height: "auto"}} />
+    <img src="/images/carrier/2-driver-loads.png" alt="Loads tab — online, waiting for offers" style={{maxWidth: "215px", height: "auto"}} />
+    <img src="/images/carrier/3-driver-loads.png" alt="Active tab — no current load" style={{maxWidth: "215px", height: "auto"}} />
+  </div>
+</Frame>
+
+Three empty states tell you exactly what's happening when there's nothing to do:
+
+- **Load matching paused** — you're offline. Tap **Turn on availability** to fix it.
+- **Waiting for offers...** — you're online but nothing matches yet. Adjust your [preferences](/carrier/onboarding) (commodities, lanes) to widen the net.
+- **Currently no active offers** — the Active tab is clear. Tap **Find Loads** to jump back to Matches.
+
+## What's next
+
+- **[Load navigation](/carrier/load-navigation)** — how the matcher decides which loads you see, and how the in-trip nav works under the hood.
+- **[Earnings](/carrier/earnings)** — track payouts, settlement status, and per-load breakdowns.

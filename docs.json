@@ -1,0 +1,55 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "FR888T Docs",
+  "colors": {
+    "primary": "#B73808",
+    "light": "#E16117",
+    "dark": "#8B2906"
+  },
+  "background": {
+    "color": {
+      "light": "#FFFEFD",
+      "dark": "#1E1A17"
+    }
+  },
+  "logo": {
+    "light": "/images/fr888t-logo.png",
+    "dark": "/images/fr888t-logo.png"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": [
+          "introduction"
+        ]
+      },
+      {
+        "group": "Carrier app",
+        "pages": [
+          "carrier/overview",
+          "carrier/welcome-and-login",
+          "carrier/forgot-password",
+          "carrier/registration",
+          "carrier/onboarding",
+          "carrier/invited-driver",
+          "carrier/pending-verification",
+          "carrier/load-navigation",
+          "carrier/loads-management",
+          "carrier/earnings",
+          "carrier/menu",
+          "carrier/fleet",
+          "carrier/users",
+          "carrier/compliance",
+          "carrier/settings",
+          "carrier/profile"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}

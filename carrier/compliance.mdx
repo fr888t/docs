@@ -1,0 +1,58 @@
+---
+title: "Compliance Centre"
+description: "Track and renew every document FR888T needs to keep you matchable — insurance, MC/DOT authorities, CDL, medical, and more."
+---
+
+The **Compliance Centre** is the single source of truth for your regulatory standing. Every document FR888T checks before matching you to a load — company-level (MC, DOT, insurance) and per-driver/per-truck — lives here, with its current status and expiry date. If something goes red, you know about it before a load goes missing.
+
+Open it from **Menu → Compliance Centre**. The dashboard's compliance percentage card during [pending verification](/carrier/pending-verification) deep-links here too.
+
+## Overview
+
+<Frame> <img src="/images/carrier/interface-1.png" alt="Compliance Centre overview with status counters" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+The header strap-line — *"Your regulatory roadmap. Stay compliant, stay on the road"* — sits above three counters that summarise everything:
+
+- **Rejected** (red) — documents the team has reviewed and turned back. Each one blocks something downstream.
+- **Expiring** (yellow) — current but lapsing within the warning window (typically 30–60 days).
+- **Verified** (green) — current and accepted.
+
+Below the counters:
+
+- **My Compliance Checklist** — the company-level documents (MC, DOT, COI, etc.) that apply to the whole carrier.
+- **Drivers** — one row per driver. Tap in to see their license, medical, and background-check status.
+- **Trucks** — one row per truck (e.g. *Dark Knight | Dry Van*, *Bat Mobile | Reefer*). Each truck has its own document set: registration, plates, inspection, photos.
+
+The split matters: a single driver out of compliance only affects loads assigned to *them*; a single truck out of compliance only affects loads assigned to *that truck*. But anything red on the company checklist (lapsed insurance, suspended MC) takes the whole account offline.
+
+## Document detail
+
+<Frame> <img src="/images/carrier/interface-2.png" alt="Compliance Centre — document statuses grouped by state" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Tap any checklist or driver/truck row and you get the same status-grouped layout:
+
+- **Action Required** (red) — rejected documents. The card explains the reason in plain language: *"Insurance Certificate — Rejected. Resubmit required to keep loading. Your certificate expired. Without an updated one, you can't accept new loads. Let's get this sorted."*
+- **Expiring Soon** (yellow) — current, but with the days remaining shown front and centre (e.g. *Medical Certificate — 45 days remaining • Expires April 10, 2025*).
+- **Pending Verification** (blue) — submitted, awaiting our team's review. Reviews typically clear in 24–48 hours.
+- **Verified & Good to Go** (green) — current and accepted. Each row shows the validity window plus a *days remaining* badge: *DOT #1234567, Valid through Dec 2026, 643 days*.
+- **Unlock more loads with more documents** — optional credentials (Hazmat Endorsement, TWIC Card, etc.) that broaden your match pool. Adding these is purely opt-in but worth it if you can.
+
+Tap any document to view it, replace it, or upload an updated version. The flow mirrors the upload screens you saw during [Onboarding](/carrier/onboarding) — file picker or camera, up to 10 MB, PDF/JPG/PNG.
+
+## What goes red — and how to fix it
+
+A few patterns we see often:
+
+- **Expired insurance.** The most common reason a verified carrier suddenly stops getting matches. Renew with your insurer, then upload the new COI under **My Compliance Checklist → Insurance Certificate**.
+- **Medical card lapsed.** Driver-specific. The driver themselves resubmits via the driver app or asks an admin to upload on their behalf.
+- **Truck inspection missing.** New trucks added without an annual inspection sit on **Pending** until uploaded.
+
+<Tip>
+Check the Compliance Centre weekly — or pin a calendar reminder for 60 days before any expiry date. Renewing while a document is still in the **Expiring Soon** state means our review can complete *before* it actually lapses, so you never lose a day of matching.
+</Tip>
+
+## What's next
+
+- **[Fleet](/carrier/fleet)** — add or update truck documents per-vehicle.
+- **[Users](/carrier/users)** — the same flow at the per-driver level.
+- **[Settings](/carrier/settings)** — separate from compliance, but where insurance billing and notification preferences live.

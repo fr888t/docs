@@ -1,0 +1,83 @@
+---
+title: "Load navigation"
+description: "How FR888T decides which loads you see — and how to make sure you see more of them."
+---
+
+When you're online, FR888T runs a continuous match between your truck (and its credentials) and every active load on the platform. Each load is offered to the **single best-matched carrier** at a time — not blasted to a list. This page explains what the matcher cares about, how an offer is delivered, and how to position yourself for more of them.
+
+The day-to-day mechanics of accepting and running a load live in [Loads management](/carrier/loads-management).
+
+## Online vs offline
+
+<Frame>
+  <div style={{display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center"}}>
+    <img src="/images/carrier/1-driver-offline.png" alt="Driver offline — load matching paused" style={{maxWidth: "215px", height: "auto"}} />
+    <img src="/images/carrier/3-driver-online.png" alt="Driver online — discoverable" style={{maxWidth: "215px", height: "auto"}} />
+  </div>
+</Frame>
+
+Online status is the gate. Offline, you're invisible to the matcher and no offer can reach you — the dashboard shows a static map and a grey **You're offline** pill. Tap it to flip to **You're online** (green pill, pulsing radar around your location). Now you're in the pool.
+
+You can also toggle availability from the power button in the top-right of the **Loads** screen.
+
+<Tip>
+Stay online whenever you're actively looking. The matcher prioritises by proximity to the pickup, so being online in the right neighborhood matters more than being online for longer hours.
+</Tip>
+
+## How matching works
+
+For every load, the matcher filters carriers by six hard criteria, then ranks the survivors:
+
+- **Weight capacity** — your truck's max payload must clear the load weight.
+- **Truck type** — Dry Van, Reefer, Flatbed, etc. Must match what the shipper requires.
+- **Commodity preference** — must include the load's commodity. Set these in [Onboarding](/carrier/onboarding) preferences.
+- **Route preference** — your active lanes must cover the pickup → dropoff corridor.
+- **Insurance status** — both liability and cargo certificates must be current. The [Compliance Centre](/carrier/compliance) flags expiries before they bite.
+- **Online status** — you're discoverable.
+
+Among carriers who pass all six, **the one closest to the pickup gets the offer first**. If they don't accept within the timer window, the offer rolls to the next-closest matching carrier — repeating until someone accepts or the load expires.
+
+## Anatomy of an offer
+
+<Frame> <img src="/images/carrier/6-driver-load-alert.png" alt="Incoming offer with timer and lane details" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+When the matcher picks you, the offer arrives full-screen with everything you need to decide in seconds:
+
+- **Payout** — top-line dollar amount, plus offered RPM and your truck's current RPM for quick comparison.
+- **Match window** — header shows how long until the match ends (typically a few minutes).
+- **Countdown bar** — animated timer until the offer auto-rolls to the next carrier. *Don't* let this run out unless you genuinely can't take it; declining promptly is better for your standing.
+- **Load details** — weight, distance, equipment, commodity.
+- **Locations** — pickup and dropoff facilities with the time windows the shipper booked.
+
+Tap **Accept** and the load lands in your **Active** tab. Skip or wait, and it quietly reassigns.
+
+<Tip>
+The two RPM numbers (offered vs your truck's) are there so you can sanity-check the rate against your operating cost before tapping accept. A green offer at $1.80/mi probably isn't actually green.
+</Tip>
+
+### New shipment offer email
+
+<Frame><img src="/images/carrier/email-new-shipment-offer-email.png" alt="New shipment offer email" /></Frame>
+
+The same offer arrives in your inbox as a **New shipment offer** email — useful if you missed the in-app push (no service, phone in the bunk, etc.). It restates everything: reference number, shipper, route, pickup and delivery windows, equipment, commodity, weight, declared value, and a hard expiry timestamp ("**the offer may be reassigned**" if you don't respond in time). The **Review & respond to offer** button deep-links you back into the app.
+
+## In-trip navigation
+
+Once accepted, the app drives the trip with turn-by-turn directions, geofenced arrival detection at pickup and dropoff, and live timers for loading and unloading. All of that is documented in the trip lifecycle section of [Loads management](/carrier/loads-management#the-trip-lifecycle).
+
+Background navigation continues if you switch apps or lock your screen — you don't need to keep FR888T in the foreground while you drive.
+
+## Getting more offers
+
+If you're online but rarely matched, three knobs are usually behind it:
+
+1. **Lane preferences too narrow.** Add more origin/destination state pairs in [Onboarding](/carrier/onboarding#lane-preferences) — every extra lane widens the funnel.
+2. **Commodities under-selected.** Pick generously. You can decline anything you don't want; you can't accept what you never see.
+3. **Compliance lapsing.** An expired insurance certificate silently disqualifies you from every match. Keep an eye on the [Compliance Centre](/carrier/compliance).
+
+Truck specs (max payload, equipment type) and vehicle photos also influence whether shippers' preferred carriers list grows — review your trucks under [Fleet](/carrier/fleet).
+
+## What's next
+
+- **[Earnings](/carrier/earnings)** — see what each accepted load actually settled at.
+- **[Compliance Centre](/carrier/compliance)** — keep all six match criteria green so offers keep flowing.

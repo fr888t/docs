@@ -1,0 +1,64 @@
+---
+title: "Earnings"
+description: "Track upcoming, earned, and missed payouts — and withdraw what you've cleared."
+---
+
+The **Earnings** tab is your finance view of FR888T. Every load you've accepted, completed, or missed shows up here, sliced by date range, with the dollar figures already worked out. When a load clears settlement, the **Withdraw Now** button lights up — that's the one-tap path from finished trip to money in your account.
+
+Open it from the bottom nav (the **$** icon) at any time.
+
+## Earned
+
+<Frame> <img src="/images/carrier/earnings1-jpg.png" alt="Earnings — Earned tab with cleared payout" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+The **Earned** tab lists every load that's settled in the selected date range. Each row shows the shipper, the load reference, the lane, and how much you cleared. A **READY** badge means the funds are available to withdraw; tap **Withdraw Now** to send the payout to your bank.
+
+The header strip summarises the range:
+
+- **Earned Trips** — count of completed, settled loads.
+- **Total Earned** — sum of those payouts.
+
+The date selector (top-right) defaults to the current period; tap it to pick a custom range, last month, year-to-date, etc.
+
+<Tip>
+**NET30 elapsed** under a load reference means the shipper's payment terms have run, and FR888T has confirmed the carrier-side settlement. That's what makes the Withdraw button live.
+</Tip>
+
+## Upcoming
+
+<Frame> <img src="/images/carrier/earnings2.png" alt="Earnings — Upcoming tab" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+**Upcoming** is your forecast — accepted loads that haven't closed settlement yet. The header shows:
+
+- **Upcoming Trips** — count of in-flight loads.
+- **Expected Total** — sum of their projected payouts.
+
+Use this view to plan around cash flow: you can see what's coming and roughly when it'll clear. An empty state ("No upcoming trips in this range") just means nothing's mid-flight in the selected dates.
+
+## Missed
+
+<Frame> <img src="/images/carrier/earnings3.png" alt="Earnings — Missed tab" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+**Missed** counts the offers that came your way but were re-assigned to another carrier — usually because you let the timer run out, were offline, or declined. The header shows:
+
+- **Missed Trips** — count of offers you didn't take.
+- **Missed Total** — the dollars those loads would have paid.
+
+It's not a penalty screen — it's a **revenue-loss tally** so you can see what staying online (or widening your [lanes](/carrier/onboarding#lane-preferences)) is worth. Empty here is good: "No missed trips. Nice work."
+
+## How payouts work
+
+FR888T uses **NET30** with shippers by default — meaning the shipper has 30 days from invoice to pay. Once their payment clears, the matching carrier payable becomes withdrawable. Concretely:
+
+1. You finish a load. The trip closes and an invoice is issued (you'll see the **Payable** confirmation email).
+2. The load sits in **Upcoming** while NET terms run.
+3. The shipper pays. FR888T verifies receipt.
+4. The load moves to **Earned** with a **READY** badge.
+5. Tap **Withdraw Now** — payout lands in the bank account on file.
+
+If a payout is taking longer than expected, the load reference deep-links to its full record; finance can usually tell you exactly which step is holding it up.
+
+## What's next
+
+- **[Loads management](/carrier/loads-management)** — keep accepting and running loads.
+- **[Settings](/carrier/settings)** — confirm your bank details and notification preferences.

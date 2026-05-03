@@ -1,0 +1,68 @@
+---
+title: "Settings"
+description: "Matching preferences, insurance details, policies, and the sign-out button."
+---
+
+**Settings** is where you tune how the platform behaves and review the legal docs. It's deliberately small — most of the day-to-day controls live elsewhere (compliance has its own centre, fleet has its own page). This screen is for things you set once and rarely revisit.
+
+Open it from **Menu → Settings**.
+
+## Settings home
+
+<Frame> <img src="/images/carrier/settings.png" alt="Settings home" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Three entries plus a sign-out button:
+
+- **Preferences** — the matcher's input knobs: commodities, lanes, insurance.
+- **Privacy Policy** — opens FR888T's privacy policy in a webview.
+- **Terms & Conditions** — same, for the carrier T&Cs.
+- **Log out** (orange, bottom) — signs you out on this device. You'll need to re-enter your password to come back in.
+
+## Preferences
+
+<Frame> <img src="/images/carrier/preferences.png" alt="Preferences screen" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Three sub-sections, each one a [matching criterion](/carrier/load-navigation#how-matching-works):
+
+- **Commodities** — what your trucks are willing to haul (General freight, Cars, Banana, Poultry, etc.). Set during onboarding; edit any time.
+- **Lanes** — origin/destination state pairs you want loads on (e.g. *Texas - California, West Coast - Midland...*). Adding lanes is the single biggest lever for getting more offers.
+- **Insurance** — the cover values and expiry dates the matcher reads. Cargo & Auto Liability, both required.
+
+Tap any row to edit. Changes apply to matching immediately — there's no resubmit step.
+
+<Tip>
+Lanes are intersected, not unioned, with the load corridor. A lane of *Texas → California* covers loads picking up in TX and dropping in CA, but not TX → Arizona. If you'd run that load, add the lane.
+</Tip>
+
+## Insurance
+
+<Frame> <img src="/images/carrier/settings-insurance.png" alt="Insurances list — Cargo and Auto" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+The **Insurances** screen (Preferences → Insurance) lists the two policies FR888T tracks:
+
+- **Carrier Cargo Insurance** — covers cargo damage or loss.
+- **Auto Insurance** — your trucks' liability cover.
+
+Tap either to see and update its details.
+
+<Frame> <img src="/images/carrier/settings-insurance-2.png" alt="Carrier Cargo Insurance — coverage and expiry" style={{maxWidth: "215px", height: "auto"}} /></Frame>
+
+Each policy detail screen has two fields:
+
+- **Coverage amount** — how much your policy is good for (e.g. `$1,000,000`). Some shippers require a minimum; matching them needs your number to clear theirs.
+- **Expiry date** — `MM-DD-YYYY`. The Compliance Centre uses this to flag the policy as **Expiring Soon** in the warning window.
+
+Tap **Update** to save. If you've also uploaded a new certificate, do that under [Compliance Centre](/carrier/compliance) so the COI itself is on file — these number fields don't replace the document, they live alongside it.
+
+<Tip>
+The expiry date you enter here is what the matcher checks against the load's pickup time. An "expires tomorrow" policy still passes today's matches, but tomorrow's matches will silently exclude you. Renew before the date, not on it.
+</Tip>
+
+## Logging out
+
+The **Log out** button at the bottom signs you out on this device. Your data stays on the platform; you just need to sign back in to use the app. If you've forgotten your password, the [Forgot password](/carrier/forgot-password) flow gets you back in by email.
+
+## What's next
+
+- **[Compliance Centre](/carrier/compliance)** — the place for the actual insurance certificate (COI) and every other document.
+- **[Profile](/carrier/profile)** — personal details and performance metrics, separate from these account-level settings.
